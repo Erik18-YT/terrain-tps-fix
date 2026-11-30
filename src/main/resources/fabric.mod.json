@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "terraintpsfix",
+  "version": "${version}",
+  "name": "Terrain TPS Fix",
+  "description": "Mantiene los TPS estables con mods pesados de terreno (Tectonic, Terralith, etc).",
+  "environment": "*",
+  "entrypoints": {
+    "preLaunch": ["com.tpsfix.PreLaunch"],
+    "main": ["com.tpsfix.TerrainTpsFix"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
